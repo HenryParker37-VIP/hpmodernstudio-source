@@ -1,0 +1,89 @@
+{
+  "name": "HP Modern Studio",
+  "identifier": "com.hpmodernstudio.source",
+  "subtitle": "Apps from HP Modern Studio",
+  "description": "HP Modernstudio apps: HP AppPort (run imported apps inside one install) and HPOJI (keyboard and inline emoji).",
+  "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/icon.png",
+  "website": "https://github.com/HenryParker37-VIP/hpmodernstudio-source",
+  "tintColor": "#3B6EA5",
+  "featuredApps": [
+    "com.hpmodernstudio.appport",
+    "local.henry.hpoji"
+  ],
+  "apps": [
+    {
+      "name": "HP AppPort",
+      "bundleIdentifier": "com.hpmodernstudio.appport",
+      "developerName": "HP Modern Studio",
+      "subtitle": "Run imported apps inside one HP AppPort install",
+      "localizedDescription": "HP AppPort is a hosted runtime (strict-signing fork of LiveContainer, AGPL-3.0). Import an IPA, run it as a guest with its own data, and open it from Home Screen shortcuts. Guest code runs only when signed with your own certificate. Corresponding source is included in each release.",
+      "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/icons/appport.png",
+      "tintColor": "#3B6EA5",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "10",
+          "date": "2026-12-07",
+          "localizedDescription": "No library detour on launch when the container lock names this same HP AppPort. Build 10. Validated on iPhone for two guests and Home Screen shortcuts; the shortcut fix itself is pending device confirmation.",
+          "size": 3536307,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpmodernstudio-source/releases/download/v0.2.0-alpha.5/HPAppPort.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow"
+        ],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "HPOJI",
+      "bundleIdentifier": "local.henry.hpoji",
+      "developerName": "Henry",
+      "subtitle": "Keyboard with Telex/VNI, symbols and HPOJI inline emoji",
+      "localizedDescription": "HPOJI keyboard (English, Vietnamese Telex/VNI, symbols, fancy text, kaomoji, translate) and the HPOJI app with inline emoji chat between your iPhone and Mac.",
+      "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpoji-altstore/main/icon.png",
+      "tintColor": "#5A6B85",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-06",
+          "localizedDescription": "112 new HPOJI faces in 7 tabs (Smiles, Love, Playful, Thinking, Sad & Worried, Sleepy & Sick, Angry) with English + Vietnamese search; earlier emoji kept under HPOJI Classic.",
+          "size": 26671706,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpoji-altstore/releases/download/v0.1.2/HPOJI-iOS-v0.1.2.ipa"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-05",
+          "localizedDescription": "Translate panel fits the normal keyboard height (space row always visible), compact redesign, auto-translate. App/keyboard sharing works under AltStore.",
+          "downloadURL": "https://github.com/HenryParker37-VIP/hpoji-altstore/releases/download/v0.1.1/HPOJI-iOS-v1.1.ipa",
+          "size": 14583211,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "HPOJI finds your Mac on the local network so you can send and receive HPOJI emoji directly, without the cloud."
+        }
+      }
+    }
+  ],
+  "news": []
+}
