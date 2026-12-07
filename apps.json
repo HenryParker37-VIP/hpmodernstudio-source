@@ -2,7 +2,7 @@
     "name": "HP Modern Studio",
     "identifier": "com.hpmodernstudio.source",
     "subtitle": "Apps from HP Modern Studio",
-    "description": "HP Modernstudio apps: HP AppPort (run imported apps inside one install) and HPOJI (keyboard and inline emoji).",
+    "description": "HP Modern Studio develops independent iOS apps for iPhone. They are distributed through this AltStore source, so every app can be installed and updated from one place.\n\nHP AppPort (alpha)\nRuns imported guest apps inside a single install. Each guest keeps its own data and can be opened from a Home Screen shortcut. Guest code runs only when it is signed with your own certificate. HP AppPort is in alpha, so features and compatibility are still changing.\n\nHPOJI\nA keyboard with English, Vietnamese (Telex and VNI), symbols, fancy text, kaomoji and translation, plus a companion app for inline emoji chat between iPhone and Mac.\n\nSource code\nHP AppPort is free software licensed under AGPL-3.0. The corresponding source is attached to every release in the source repository:\nhttps://github.com/HenryParker37-VIP/hpmodernstudio-source",
     "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/logo-circle.png",
     "website": "https://github.com/HenryParker37-VIP/hpmodernstudio-source",
     "tintColor": "#3B6EA5",
