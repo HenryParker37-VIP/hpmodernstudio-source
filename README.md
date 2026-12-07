@@ -1,7 +1,18 @@
-# HP Modern Studio AltStore source (draft, not published)
+# HP Modern Studio AltStore source
 
-`apps.json` is a draft of an AltStore source with identifier `com.hpmodernstudio.source`.
+Add this source in AltStore (Sources tab, +) with:
 
-**Not published.** AltStore downloads sources anonymously, so the IPAs must live in a public place. This draft points HP AppPort at `https://github.com/HenryParker37-VIP/hpmodernstudio-source/releases/download/v0.2.0-alpha.5/HPAppPort.ipa`, a repo that does not exist yet. Publishing it would also publish the AGPL-3.0 runtime, so the source zip must be published alongside it. The main HP AppPort repo stays private.
+https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/apps.json
 
-Before publishing: create the public repo, upload `HPAppPort.ipa` and `HPAppPort-runtime-source.zip` as release assets, add `icon.png` and `icons/appport.png`, then push `apps.json` to `main`. Each new release adds one entry to `versions` (newest first). Recheck `size` and `downloadURL`.
+| App | Version | Build | Notes |
+|---|---|---|---|
+| HP AppPort | 0.2.0 | 10 | Hosted runtime for imported guest apps. Prerelease, simulator-validated, iPhone check pending for the Shortcut launch fix. |
+| HPOJI | 0.1.2 | 3 | Hosted from [hpoji-altstore](https://github.com/HenryParker37-VIP/hpoji-altstore/releases). |
+
+## Source archive
+
+HP AppPort is AGPL-3.0. The corresponding source for each HP AppPort IPA is attached to its release as `HPAppPort-runtime-source.zip`. Checksums are in `SHA256SUMS.txt`.
+
+## Updating
+
+Each new app release adds one entry to `versions` in `apps.json` (newest first), with the release's `downloadURL`, `size` and `buildVersion`.
