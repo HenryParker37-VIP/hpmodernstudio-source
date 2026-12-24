@@ -6,7 +6,7 @@ https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/a
 
 | App | Version | Build | Notes |
 |---|---|---|---|
-| HP AppPort | 0.2.0 | 10 | Hosted runtime for imported guest apps. Prerelease, simulator-validated, iPhone check pending for the Shortcut launch fix. |
+| HP AppPort | 0.2.0 | 11 | Hosted runtime for imported guest apps. Prerelease, simulator-validated, iPhone check pending for the keep-running fix. |
 | HPOJI | 0.1.2 | 3 | Hosted from [hpoji-altstore](https://github.com/HenryParker37-VIP/hpoji-altstore/releases). |
 
 ## Source archive

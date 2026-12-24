@@ -24,6 +24,15 @@
             "versions": [
                 {
                     "version": "0.2.0",
+                    "buildVersion": "11",
+                    "date": "2026-12-25",
+                    "localizedDescription": "Apps opened from a Shortcut now stay open when you switch away, so you come back to where you were. Fixes the \"LiveProcess extension not found\" error when opening an app from the library. Build 11. Validated on the simulator; iPhone check pending.",
+                    "size": 3536563,
+                    "minOSVersion": "17.0",
+                    "downloadURL": "https://github.com/HenryParker37-VIP/hpmodernstudio-source/releases/download/v0.2.0-alpha.6/HPAppPort.ipa"
+                },
+                {
+                    "version": "0.2.0",
                     "buildVersion": "10",
                     "date": "2026-12-07",
                     "localizedDescription": "No library detour on launch when the container lock names this same HP AppPort. Build 10. Validated on iPhone for two guests and Home Screen shortcuts; the shortcut fix itself is pending device confirmation.",
