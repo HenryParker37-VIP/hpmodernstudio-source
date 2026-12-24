@@ -17,11 +17,20 @@
             "developerName": "HP Modern Studio",
             "subtitle": "Run imported apps inside one HP AppPort install",
             "localizedDescription": "HP AppPort is a hosted runtime (strict-signing fork of LiveContainer, AGPL-3.0). Import an IPA, run it as a guest with its own data, and open it from Home Screen shortcuts. Guest code runs only when signed with your own certificate. Corresponding source is included in each release.",
-            "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/icons/appport.png",
+            "iconURL": "https://raw.githubusercontent.com/HenryParker37-VIP/hpmodernstudio-source/main/icons/appport-ribbon.png",
             "tintColor": "#3B6EA5",
             "category": "utilities",
             "screenshots": [],
             "versions": [
+                {
+                    "version": "0.2.0",
+                    "buildVersion": "12",
+                    "date": "2026-12-25",
+                    "localizedDescription": "New app icon: a ribbon P for Port with an app tile docked inside, in light, dark and tinted versions. Nothing else changed since build 11. Validated on the simulator.",
+                    "size": 7377876,
+                    "minOSVersion": "17.0",
+                    "downloadURL": "https://github.com/HenryParker37-VIP/hpmodernstudio-source/releases/download/v0.2.0-alpha.7/HPAppPort.ipa"
+                },
                 {
                     "version": "0.2.0",
                     "buildVersion": "11",
